@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hamro Cottage Restaurant</title>
+  <meta name="description" content="Hamro Cottage Restaurant in Kapilvastu, Taulihawa. View menu, prices, contact and Google Maps location." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-bg"></div>
+    <nav class="nav">
+      <a class="brand" href="#top" aria-label="Hamro Cottage Restaurant Home">
+        <div class="logo">
+          <div class="logo-inner">
+            <div class="logo-bowl"></div>
+            <div class="logo-steam"></div>
+            <div class="logo-hc">HC</div>
+            <div class="logo-small">COTTAGE</div>
+            <div class="logo-leaf">🍃</div>
+          </div>
+        </div>
+        <div>
+          <div class="brand-name">Hamro Cottage</div>
+          <div class="brand-subtitle">Restaurant</div>
+        </div>
+      </a>
+
+      <div class="desktop-links">
+        <a href="#menu">Menu</a>
+        <a href="#cottage">Cottage</a>
+        <a href="#location">Location</a>
+      </div>
+      <a class="mobile-menu-btn" href="#menu">Menu</a>
+    </nav>
+
+    <section id="top" class="hero-grid">
+      <div class="hero-copy">
+        <div class="badge">🌿 Cottage seating • Garden path • Local taste</div>
+        <h1>Sit inside a cottage. Eat food that feels <span>home-made.</span></h1>
+        <p>Hamro Cottage Restaurant brings a garden cottage feel with Mo:Mo, chowmein, chicken chilli, mutton taas, sekuwa and fresh snacks.</p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn primary">View Menu</a>
+          <a href="https://www.google.com/maps?q=27.5559567,83.0527387" target="_blank" rel="noreferrer" class="btn secondary">Open Google Maps</a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="photo-grid top-grid">
+          <div class="photo-card cottage">
+            <div class="photo-label">Restaurant View</div>
+            <div class="photo-text"><strong>Green Cottage Courtyard</strong><span>Outdoor path, garden seating and private cottage feel</span></div>
+          </div>
+          <div class="photo-card inside">
+            <div class="photo-label">Restaurant View</div>
+            <div class="photo-text"><strong>Cozy Inside Seating</strong><span>Wooden table, curtains and warm local vibe</span></div>
+          </div>
+        </div>
+        <div class="photo-grid bottom-grid">
+          <div class="popular-card">
+            <p>Popular</p>
+            <div class="popular-item"><span>🥟 Chicken Mo:Mo</span><b>Rs. 150</b></div>
+            <div class="popular-item"><span>🍗 Chicken Chilli</span><b>Rs. 340</b></div>
+            <div class="popular-item"><span>🍖 Mutton Taas</span><b>Rs. 350</b></div>
+          </div>
+          <div class="photo-card garden">
+            <div class="photo-label">Restaurant View</div>
+            <div class="photo-text"><strong>Garden Restaurant Feel</strong><span>Perfect for family food, snacks and relaxed evenings</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <section id="cottage" class="features">
+    <div class="feature-grid">
+      <div class="feature"><div>🏡</div><h3>Cottage Seating</h3><p>Small private hut-style seating.</p></div>
+      <div class="feature"><div>🌴</div><h3>Garden Area</h3><p>Green outdoor path and plants.</p></div>
+      <div class="feature"><div>🔥</div><h3>Hot Food</h3><p>Fresh snacks and full meals.</p></div>
+      <div class="feature"><div>📍</div><h3>Easy Location</h3><p>Tap location for Google Maps.</p></div>
+    </div>
+  </section>
+
+  <main id="menu" class="menu-section">
+    <div class="menu-header">
+      <div>
+        <p class="section-kicker">Full Menu</p>
+        <h2>Menu & Prices</h2>
+        <p>Full = full plate, Half = half plate.</p>
+      </div>
+      <label class="search-box">
+        <span>⌕</span>
+        <input id="menuSearch" type="search" placeholder="Search momo, mo:mo, chicken, soup..." />
+      </label>
+    </div>
+    <div id="menuGrid" class="menu-grid"></div>
+    <div id="noResults" class="no-results" hidden>No menu items found.</div>
+  </main>
+
+  <section id="location" class="location-section">
+    <div class="location-grid">
+      <div class="location-card">
+        <p class="section-kicker">Visit Us</p>
+        <h2>Find Hamro Cottage Restaurant</h2>
+        <p>Kapilvastu, Taulihawa, Bhicchuchowk-3</p>
+        <p class="muted">Coordinates: 27.5559567, 83.0527387</p>
+        <div class="location-actions">
+          <a href="https://www.google.com/maps?q=27.5559567,83.0527387" target="_blank" rel="noreferrer" class="btn primary">Open in Google Maps</a>
+          <a href="tel:9867326742" class="btn outline">Call 9867326742</a>
+        </div>
+      </div>
+      <a class="map-preview" href="https://www.google.com/maps?q=27.5559567,83.0527387" target="_blank" rel="noreferrer">
+        <div class="map-tag">Tap map to open directions</div>
+        <div class="map-pin">📍</div>
+        <div class="map-caption"><strong>Hamro Cottage Restaurant</strong><span>Google Maps location preview</span></div>
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div>
+      <h3>Hamro Cottage Restaurant</h3>
+      <p>Kapilvastu, Taulihawa, Bhicchuchowk-3</p>
+    </div>
+    <p>Contact: 9867326742 • 9700206801</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
